@@ -1,26 +1,41 @@
 # Corbett Austin
 
-**AI Enablement & Implementation | Product Operations | Business Analytics**
+**AI Enablement and Business Analytics**
 
-I translate ambiguous workflows into governed AI-enabled systems, measurable decision support, and practical implementation.
+I help teams bring AI tools into their daily workflows and measure whether the tools help. I come from 6+ years in real estate technology and property operations, so I start with how the team works today.
 
 ## Selected work
 
-### Personal Agentic Operating System
+### Agentic Operating System (private repository)
 
-One evolving umbrella project spanning orchestration, memory and retrieval, evaluation and governance, reliability and observability, and analytics. The system is privately maintained; this profile describes only its architecture and operating principles, without unpublished performance claims.
+A Python system that runs AI work as governed steps: a plan, a locked acceptance contract, a generator, and a separate evaluator. A person approves every external action.
+
+- Designed five reusable business workflows. All five passed an independent first-round evaluation.
+- Logged 180 governed runs. An independent review step flagged 13 of 74 for revision or escalation.
+- Built 25 role-based prompt assets and a seven-metric adoption scorecard for a planned user pilot.
+
+The code is private. A walkthrough is available on request.
+
+### Risk-ranking model for a government client
+
+Drexel capstone, September to December 2026. I led the modeling and data workstream for a four-person team.
+
+- Used SQL and Python to clean roughly 2M public records into a single analysis table, and documented every data decision for handoff.
+- Directed AI-assisted development of the model and an independent code review. The ranking was 2.6 to 5.8 times as precise as the client's existing rule across three retrospective years.
+
+The code and data are confidential.
+
+### [Wildfire insurance pricing prototype](https://github.com/corbettaustin/wildfire-risk-intelligence)
+
+Drexel team project, March to June 2026. As AI workflow lead, I designed the AI-assisted sprint workflows and wrote the team's AI playbook. The team delivered a working prototype in four agile sprints, built in R, Python, and D3.js.
 
 ### [Rhode Island listing-price forecasting](https://github.com/corbettaustin/real-estate-time-series)
 
-A reproducible R time-series project comparing ETS and seasonal ARIMA models with rolling-origin validation.
+An R time-series project: twelve models on 117 months of FRED data, with a rolling-origin check across five validation windows.
 
 ### [Product-return prediction](https://github.com/corbettaustin/kaggle-predictive-analytics)
 
-A team-based Kaggle project. I built and iterated the repository's modeling pipeline from preprocessing and cross-validation through leakage checks, XGBoost, CatBoost, and the final ensemble submission.
-
-### [Venture-capital data visualization](https://github.com/corbettaustin/vc-data-visualization)
-
-An R-based visual analysis of how venture investment patterns shifted around the 2008 financial crisis.
+A team Kaggle project in R. I built the modeling pipeline: preprocessing, cross-validation, leakage checks, and an XGBoost and CatBoost ensemble.
 
 ## How I work
 
@@ -31,6 +46,8 @@ An R-based visual analysis of how venture investment patterns shifted around the
 
 ## Background
 
-MS Business Analytics candidate at Drexel University's LeBow College of Business, expected December 2026, with experience across revenue operations, real-estate operations, analytics, and implementation.
+- **Orchard, 2021 to 2024.** Account Executive. Generated $8.4M in revenue across 8 US territories and finished 2023 as the #2 Account Executive. Worked with Revenue Operations on Salesforce workflows and supported team adoption of Looker and Gong.
+- **Independent AI consulting, August 2026 to present.** I advise an SMB client on AI strategy.
+- **M.S. Business Analytics, Drexel University, LeBow College of Business.** December 2026.
 
 [LinkedIn](https://www.linkedin.com/in/corbettcaustin/)
